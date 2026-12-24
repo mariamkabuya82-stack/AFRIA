@@ -1,0 +1,107 @@
+body{
+    margin: 0;
+    background-image: url(Afria/afria2.png);
+    color: #5A3A32;
+}
+.accueil{
+    min-height: 100vh;
+    text-align: center;
+    padding: 40px 25px;
+    box-sizing: border-box;
+}
+.logo{
+    font-family:serif;
+    font-size: 70px;
+    font-weight: normal;
+    color: #6B3F32;
+    margin: 80px 0 15px;
+}
+.description{
+    font-size: 19px;
+    line-height: 1.6;
+    color: #6B4A42;
+    max-width: 330px;
+    margin: 0 auto 25px;
+}
+.safe-place{
+    text-align: center;
+    display: block;
+    width: 100%;
+    font-size: 15px;
+    letter-spacing: 5px;
+    color: #7A554C;
+    margin: 25px 0 0;
+    
+}
+.btn-commencer{
+    background-color: #4A2A1A;
+    color:white;
+    border:none;
+    border-radius: 30px;
+    padding: 16px 0;
+    width: 100%;
+    max-width: 320px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.btn-connexion{
+    background-color: #FAD8D4;
+    color: #6B3F32;
+    border: 1.5px solid #6B3F32;
+    border-radius: 30px;
+    padding: 16px 0;
+    width: 100%;
+    max-width: 320px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.connexion a, a{
+    color: #B5541C;
+    text-decoration: none;
+}
+.piliers{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin: 20px auto 40px;
+    font-size: 17px;
+}
+.pilier{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.icone{
+    position: relative;
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E8C7C3;
+    border-radius: 50%;
+    color: #6B3F32;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+.separateur{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px auto 35px;
+}
+.separateur span{
+    width: 70px;
+    height: 1px;
+    background-color: #B98786;
+}
+.separateur .point{
+    width: auto;
+    height: auto;
+    background: none;
+    color: #9A6A5F;
+    font-size: 20px;
+}

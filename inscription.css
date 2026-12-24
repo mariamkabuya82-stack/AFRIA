@@ -1,0 +1,215 @@
+.formulaire-inscription{
+    width: 90%;
+    max-width: 430px;
+    margin: 30px auto;
+    padding: 30px 25px;
+    box-sizing: border-box;
+    background-color: rgba(255, 248, 246, 0.88);
+    border: 2px solid #6B3F32;
+    border-radius: 24px;
+    box-shadow: 0px 8px 25px rgba(63, 38, 24, 0.15);
+
+}
+.page-inscription{
+    min-width: 100vh;
+    padding: 40px 25px;
+    box-sizing: border-box;
+}
+.titre-inscription{
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    font-size: 36px;
+    font-weight: normal;
+    color: #6B3F32;
+    text-align: center;
+    margin: 20px 0 10px;
+}
+.sous-titre-inscription{
+    font-size: 18px;
+    color: #7A554C;
+    text-align: center;
+    margin: 0 auto 30px;
+}
+.label-incription{
+    display: block;
+    font-size: 14px;
+    color: #6B4A42;
+    margin:0 0 8px;
+}
+.input-inscription{
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    padding: 13px 16px;
+    margin: 0 auto 20px;
+    border: 1px solid #C9A9A2;
+    border-radius: 12px;
+    background-color: #F8ECE1;
+    color: #5A3A32;
+    font-size: 15px;
+}
+.input-inscription:focus{
+    outline: none;
+    border-color: pink;
+}
+.btn-creer{
+    display: block;
+    margin: 10px auto 0;
+    background-color: #F3E3E1;
+    color: #6B3F32;
+    border: 1.5px solid #6B3F32;
+    padding: 12px 38px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+
+.page-connexion{
+    min-height: 100vh;
+    padding: 40px 25px;
+    box-sizing: border-box;
+}
+
+.titre-connexion{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #6B3F32;
+    text-align: center;
+    margin: 20px 0 10px;
+}
+.sous-titre-connexion{
+    font-size: 16px;
+    color: #7A554C;
+    text-align: center;
+    margin: 0 auto 30px;
+}
+.formulaire-connexion{
+    width: 90%;
+    max-width: 430px;
+    margin: 30px auto;
+    padding: 35px 25px;
+    box-sizing: border-box;
+    background-color: rgba(255, 248, 246, 0.88);
+    border: 2px solid #6B3F32;
+    border-radius: 24px;
+    box-shadow: 0 8px 25px rgba(63, 38, 24, 0.15);
+    text-align: left;
+    
+}
+label-connexion{
+    display: block;
+    font-size: 15px;
+    color: #6B3F32;
+    margin-bottom: 8px;
+}
+.input-connexion{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 15px;
+    margin-bottom: 22px;
+    border: 1px solid #C9A9A2;
+    border-radius: 10px;
+    background-color: #F8ECE1;
+    color: #5A3A32;
+    font-size: 15px;
+}
+.input-connexion:focus{
+    outline: none;
+    border-color: #6B3F32;
+}
+.actions-connexion{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 10px;
+}
+.mot-de-passe-oublie{
+    color: #6B3F32;
+    font-size: 14px;
+    text-decoration: none;
+}
+.mot-de-passe-oublie:hover{
+    text-decoration: underline;
+}
+.btn-connexion-page{
+    background-color: #F3E3E1;
+    color: #6B3F32;
+    border: 1.5px solid #6B3F32;
+    padding: 12px 38px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+
+
+.formulaire-mot-de-passe{
+    width: 90%;
+    max-width: 430px;
+    margin: 30px auto;
+    padding: 30px 25px;
+    box-sizing: border-box;
+    background-color: rgba(255, 248, 246, 0.88);
+    border: 2px solid #6B3F32;
+    border-radius: 24px;
+    box-shadow: 0 8px 25px rgba(63, 38, 24, 0.15);
+    text-align: left;
+
+}
+.page-mot-de-passe{
+    min-width: 100vh;
+    padding: 40px 25px;
+    box-sizing: border-box;
+}
+.titre-mot-de-passe{
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    font-size: 36px;
+    font-weight: normal;
+    color: #6B3F32;
+    text-align: center;
+    margin: 20px 0 10px;
+}
+.sous-titre-mot-de-passe{
+    font-size: 18px;
+    line-height: 1.5;
+    color: #7A554C;
+    text-align: center;
+    max-width: 350px;
+    margin: 0 auto 30px;
+}
+.label-mot-de-passe{
+    display: block;
+    font-size: 15px;
+    color: #6B4A42;
+    margin: 8px;
+}
+.input-mot-de-passe{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 15px;
+    margin-bottom: 22px;
+    border: 1px solid #C9A9A2;
+    border-radius: 10px;
+    background-color: #F8ECE1;
+    color: #5A3A32;
+    font-size: 15px;
+}
+.input-mot-de-passe:focus{
+    outline: none;
+    border-color: #6B3F32;
+}
+.btn-mot-de-passe{
+    display: block;
+    margin: 10px auto 0;
+    background-color: #F3E3E1;
+    color: #6B3F32;
+    border: 1.5px solid #6B3F32;
+    padding: 12px 38px;
+    font-size: 15px;
+    cursor: pointer;
+}
